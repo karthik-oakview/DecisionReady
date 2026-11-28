@@ -70,9 +70,9 @@ Uses React Native Maps and the OpenStreetMap Overpass API to display nearby emer
 
 ## Application Screenshots
 
-| Personalized Action Plan | Emergency Kit | Emergency Resource Map |
-|---|---|---|
-| ![Action Plan](images/action-plan.png) | ![Emergency Kit](images/emergency-kit.png) | ![Resource Map](images/resource-map.png) |
+| Welcome | Home | Results | Emergency Plan | Emergency Kit | Emergency Map | 
+|---|---|---|---|---|---|
+| ![Welcome](images/DecisionReadyWelcome.png) | ![Home](images/DecisionReadyHome.png) | ![Results](images/DecisionReadyResults.png) | ![Emergency Plan](images/DecisionReadyEmergencyplan.png) |![Emergency Kit](images/DecisionReadyEmergencykit.png) |![Emergency Map](images/DecisionReadyEmergencymap.png) |
 
 Screenshots may include fictional emergency scenarios used for demonstration.
 
